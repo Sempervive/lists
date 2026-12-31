@@ -7,10 +7,6 @@
 **11,485 foods. 94,370 gyms. 7,521 California plants.**
 Three big lists, one tap, zero ads. 🎉
 
-![Foods](https://img.shields.io/badge/%F0%9F%8D%95_foods-11%2C485-E2711D?style=for-the-badge)
-![Gyms](https://img.shields.io/badge/%F0%9F%8F%8B%EF%B8%8F_gyms-94%2C370-3F6B4A?style=for-the-badge)
-![Plants](https://img.shields.io/badge/%F0%9F%8C%BC_plants-7%2C521-D8B25A?style=for-the-badge)
-
 </div>
 
 ---
