@@ -4,7 +4,7 @@
 
 # 🌮 Hungry? Good. So are we. 🍔
 
-**11,485 foods. 94,370 gyms. 7,521 California plants.**
+**14,969 foods. 94,370 gyms. 7,521 California plants.**
 Three big lists, one tap, zero ads. 🎉
 
 </div>
@@ -22,18 +22,18 @@ Menus change. Gyms open. Botanists rename things for fun. So when somebody taps 
 <img src="art/takeout.webp" alt="A paper bag and a wrapped cheeseburger" align="right" width="170">
 
 ### 🌯 Foods and restaurant menus
-**11,485 foods** with their calories, protein, carbs and fat. 💪
+**14,969 foods** with their calories, protein, carbs and fat. 💪
 Drive-through at midnight? Meal prep on Sunday? Grandma's green beans? We've got you.
 
 - 🥦 Everyday foods from the U.S. government's own food data
-- 🍗 **32 restaurants**, each from its own published nutrition sheet
-- 🗓️ Fresh as of **2026-12-22**
+- 🍗 **44 restaurants**, each from its own published nutrition sheet
+- 🗓️ Fresh as of **2026-12-31**
 
 <details>
 <summary>🍽️ <b>See every restaurant</b></summary>
 <br>
 
-Auntie Anne's · Bojangles · Captain D's · Carl's Jr. · Checkers and Rally's · Chick-fil-A · Chipotle · Culver's · Dave's Hot Chicken · Del Taco · Domino's · Dunkin' · Dutch Bros · El Pollo Loco · Five Guys · In-N-Out Burger · Jack in the Box · Jamba · Little Caesars · Noodles & Company · Panda Express · Panera Bread · Pei Wei · Portillo's · Quiznos · Round Table Pizza · Rubio's · Taco Bueno · Taco John's · The Halal Guys · Whataburger · Wienerschnitzel
+Arby's · Auntie Anne's · Bojangles · Burger King · Captain D's · Carl's Jr. · Checkers and Rally's · Chick-fil-A · Chipotle · Culver's · Dave's Hot Chicken · Del Taco · Domino's · Dunkin' · Dutch Bros · El Pollo Loco · Five Guys · Hardee's · In-N-Out Burger · Jack in the Box · Jamba · KFC · Little Caesars · Noodles & Company · Panda Express · Panera Bread · Pei Wei · Pizza Hut · Popeyes · Portillo's · Quiznos · Round Table Pizza · Rubio's · Sonic · Starbucks · Taco Bell · Taco Bueno · Taco John's · The Halal Guys · Wendy's · Whataburger · White Castle · Wienerschnitzel · Wingstop
 
 </details>
 
